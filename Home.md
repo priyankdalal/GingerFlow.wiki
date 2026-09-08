@@ -26,7 +26,5 @@ Build a workflow by connecting typed nodes on a canvas, inspect every execution,
 
 ## Important links
 
-- [Project README](../README.md)
-- [Plugin development reference](../docs/plugin_development.md)
-- [Development guide](../development.md)
-- [HTML application documentation](../docs/documentation/welcome.html)
+- [Project README](https://github.com/priyankdalal/GingerFlow/blob/main/README.md)
+- [Plugin development reference](https://github.com/priyankdalal/GingerFlow/blob/main/docs/plugin_development.md)
