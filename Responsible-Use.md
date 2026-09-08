@@ -13,4 +13,4 @@ Before running a workflow:
 
 The core application does not currently send workflow data, file contents, credentials, execution payloads, plugin data, or telemetry to the GingerFlow developer. Workflows and plugins may still communicate with APIs, databases, FTP servers, email services, cloud services, or other external systems that the workflow owner configures.
 
-Review [`docs/license_compliance_checklist.md`](../docs/license_compliance_checklist.md) before distributing builds or adding dependencies.
+Review [`docs/license_compliance_checklist.md`](https://github.com/priyankdalal/GingerFlow/blob/main/docs/license_compliance_checklist.md) before distributing builds or adding dependencies.
